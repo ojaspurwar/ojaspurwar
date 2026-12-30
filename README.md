@@ -34,7 +34,7 @@ I'm **Ojas Purwar**, a 19-year-old first-year **B.Tech** student at **BML Munjal
 
 Currently transitioning from foundational **C programming** into **Python**, **Go**, and **Data Structures & Algorithms (DSA)**, I enjoy building hands-on hardware prototypes, competing in hackathons, and exploring cloud infrastructure. When I'm not flashing firmware onto an **ESP32-C3** or writing security scripts in **Kali WSL**, you'll find me lifting weights or exploring high-intensity tactical shooters and physics-based sandboxes.
 
-- **Education:** B.Tech @ BML Munjal University (Semester 2) — C Programming, Circuit Analysis (Thevenin & Norton), Vector Calculus
+- **Education:** B.Tech @ BML Munjal University (Semester 2) — C, Python, Go, Data Structures & Algorithms (DSA)
 - **Current Focus:** Cybersecurity & Ethical Hacking • Python & Go Tooling • DSA • Cloud Labs
 - **Hardware:** ESP32-C3 Mini • Coreless Brushed Motor Control • Micro-Drones & Telemetry
 - **Environment:** Windows + Kali Linux (WSL) • Arduino IDE • Docker • Antigravity CLI (`agy`)
@@ -58,7 +58,7 @@ Currently transitioning from foundational **C programming** into **Python**, **G
       <h4>⚡ Embedded Hardware &amp; Systems</h4>
       <ul>
         <li><strong>ESP32-C3 Mini</strong>: Firmware flashing, telemetry experiments, and micro-drone prototyping with coreless brushed motor control (migrated from Thonny to Arduino IDE for reliable flashing).</li>
-        <li><strong>Foundations</strong>: C Programming, Circuit Analysis (Thevenin's &amp; Norton's theorems), Vector Calculus, and DSA.</li>
+        <li><strong>Foundations</strong>: C Programming, Python, Go, and Data Structures &amp; Algorithms (DSA).</li>
         <li><strong>Cloud &amp; Ops</strong>: Google Cloud Skills Arcade labs, Docker containers, and Windows CLI storage management (Robocopy, symlinks across HDD/SSD).</li>
       </ul>
     </td>
