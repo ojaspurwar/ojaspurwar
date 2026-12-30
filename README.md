@@ -34,13 +34,11 @@ I'm **Ojas Purwar**, a 19-year-old first-year **B.Tech** student at **BML Munjal
 
 Currently transitioning from foundational **C programming** into **Python**, **Go**, and **Data Structures & Algorithms (DSA)**, I enjoy building hands-on hardware prototypes, competing in hackathons, and exploring cloud infrastructure. When I'm not flashing firmware onto an **ESP32-C3** or writing security scripts in **Kali WSL**, you'll find me lifting weights or exploring high-intensity tactical shooters and physics-based sandboxes.
 
-```yaml
-education:   "B.Tech @ BML Munjal University (Sem 2) — C, Circuit Analysis (Thevenin & Norton), Vector Calculus"
-focus:       "Cybersecurity & Ethical Hacking • Python & Go Tooling • DSA • Cloud Labs"
-hardware:    "ESP32-C3 Mini • Coreless Brushed Motor Control • Micro-Drones & Telemetry"
-environment: "Windows + Kali Linux (WSL) • Arduino IDE • Docker • Antigravity CLI (agy)"
-hackathons:  "SIH 2026 • Nvidia Hackathon • PromptWar • TechStorm"
-```
+- **Education:** B.Tech @ BML Munjal University (Semester 2) — C Programming, Circuit Analysis (Thevenin & Norton), Vector Calculus
+- **Current Focus:** Cybersecurity & Ethical Hacking • Python & Go Tooling • DSA • Cloud Labs
+- **Hardware:** ESP32-C3 Mini • Coreless Brushed Motor Control • Micro-Drones & Telemetry
+- **Environment:** Windows + Kali Linux (WSL) • Arduino IDE • Docker • Antigravity CLI (`agy`)
+- **Hackathons:** SIH 2026 • Nvidia Hackathon • PromptWar • TechStorm
 
 ---
 
