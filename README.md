@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=180&section=header&text=Ojas%20Purwar&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Systems%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Embedded%20Hardware&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Ojas Purwar Header" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a1914,50:064e3b,100:059669&height=140&section=header&text=Ojas%20Purwar&fontSize=42&fontColor=ecfdf5&fontAlignY=42&desc=Systems%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Embedded%20Hardware&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Ojas Purwar Header" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=First-Year+B.Tech+Student+%7C+Aspiring+Cybersecurity+Engineer;ESP32-C3+%26+Embedded+Systems+Tinkerer;Building+Security+Tooling+in+Python+%26+Go+(Kali+WSL);Hackathon+Builder+(SIH+2026+%E2%80%A2+Nvidia+Hackathon)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=10B981&center=true&vCenter=true&width=720&lines=First-Year+B.Tech+Student+%7C+Aspiring+Cybersecurity+Engineer;ESP32-C3+%26+Embedded+Systems+Tinkerer;Building+Security+Tooling+in+Python+%26+Go+(Kali+WSL);Hackathon+Builder+(SIH+2026+%E2%80%A2+Nvidia+Hackathon)" alt="Typing SVG" />
 </a>
 
 <br />
@@ -13,15 +13,15 @@
 <!-- Status & Quick Badges -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ojas-purwar-0377ba30a">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b1410?style=for-the-badge&logo=linkedin&logoColor=10b981" alt="LinkedIn" />
   </a>
   <a href="mailto:ojaspurwar@hotmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT-0f172a?style=for-the-badge&logo=microsoftoutlook&logoColor=38bdf8" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-0b1410?style=for-the-badge&logo=microsoftoutlook&logoColor=10b981" alt="Email" />
   </a>
   <a href="https://www.instagram.com/ojas_purwar/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-0b1410?style=for-the-badge&logo=instagram&logoColor=10b981" alt="Instagram" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=ojaspurwar&style=for-the-badge&color=0284c7&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=ojaspurwar&style=for-the-badge&color=059669&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 </div>
@@ -87,7 +87,7 @@ Currently transitioning from foundational **C programming** into **Python**, **G
 <img src="https://img.shields.io/badge/ESP32--C3-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32-C3" />
 <img src="https://img.shields.io/badge/Arduino_IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" />
 <img src="https://img.shields.io/badge/Kali_Linux_(WSL)-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux WSL" />
-<img src="https://img.shields.io/badge/Nmap-0f172a?style=for-the-badge&logo=wireshark&logoColor=38bdf8" alt="Nmap" />
+<img src="https://img.shields.io/badge/Nmap-0b1410?style=for-the-badge&logo=wireshark&logoColor=10b981" alt="Nmap" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 
 <br /><br />
@@ -95,9 +95,9 @@ Currently transitioning from foundational **C programming** into **Python**, **G
 **Cloud, AI & APIs**
 <br />
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-<img src="https://img.shields.io/badge/OpenRouter_API-0f172a?style=for-the-badge&logo=openai&logoColor=38bdf8" alt="OpenRouter API" />
-<img src="https://img.shields.io/badge/GraphHopper_API-0f172a?style=for-the-badge&logo=openstreetmap&logoColor=38bdf8" alt="GraphHopper Directions API" />
-<img src="https://img.shields.io/badge/Antigravity_CLI_(agy)-0f172a?style=for-the-badge&logo=windowsterminal&logoColor=38bdf8" alt="Antigravity CLI" />
+<img src="https://img.shields.io/badge/OpenRouter_API-0b1410?style=for-the-badge&logo=openai&logoColor=10b981" alt="OpenRouter API" />
+<img src="https://img.shields.io/badge/GraphHopper_API-0b1410?style=for-the-badge&logo=openstreetmap&logoColor=10b981" alt="GraphHopper Directions API" />
+<img src="https://img.shields.io/badge/Antigravity_CLI_(agy)-0b1410?style=for-the-badge&logo=windowsterminal&logoColor=10b981" alt="Antigravity CLI" />
 
 </div>
 
@@ -122,12 +122,12 @@ Currently transitioning from foundational **C programming** into **Python**, **G
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=ojaspurwar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="Ojas Purwar's GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ojaspurwar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=ojaspurwar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1410&title_color=10b981&icon_color=10b981&text_color=e2e8f0" alt="Ojas Purwar's GitHub Stats" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ojaspurwar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1410&title_color=10b981&text_color=e2e8f0" alt="Top Languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=ojaspurwar&theme=tokyonight&hide_border=true&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=ojaspurwar&theme=tokyonight&hide_border=true&background=0b1410&ring=10b981&fire=10b981&currStreakLabel=10b981" alt="GitHub Streak" />
 
 </div>
 
